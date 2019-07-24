@@ -29,3 +29,40 @@ python setup.py install
 
 ### tutorial
 
+#### 1. connect to server
+```python
+from alpaca_serving.client import *
+ac = AlpacaClient()
+```
+
+#### 2. initiate the model
+```python
+ac.initiate(1)
+# 'MODEL INITIATED' if there is no existing model with same project_id = 1
+# 'MODEL LOADED' if there is existing model with same project_id = 1
+```
+
+If 'MODEL INITIATED' appears, we should build word, label mappings before we use the model.
+```python
+ac.online_initiate(sent,[['B-PER', 'I-PER', 'B-LOC', 'I-LOC', 'B-ORG', 'I-ORG', 'B-MISC', 'I-MISC', 'O']])
+```
+
+#### 3. Get indices of the most ambiguous instances by active learning method.
+```python
+active_indices = ac.active_learning(sent, acquire=5)
+```
+
+#### 4. Train the model with those instances.
+```python
+active_sent = [sent[a_i] for a_i in active_indices]
+active_label = [label[a_i] for a_i in active_indices]
+ac.online_learning(active_sent,active_label, epoch=5, batch=5)
+# 'Online learning completed'
+```
+
+#### 5. Get prediction
+```python
+ac.predict(‘New York and Paris’)
+# {'words': ['Paris', 'and', 'New', 'York'], 'entities': [], 'tags': [['B-LOC', 'O', 'B-LOC', 'I-LOC']]}
+```
+
