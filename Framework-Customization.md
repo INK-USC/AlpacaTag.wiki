@@ -35,7 +35,9 @@ self.model = CNN_BiLSTM_CRF(self.p.word_vocab_size,
                                     self.char_lstm_size,
                                     self.p._label_vocab.vocab, pretrained=embeddings)
 ```
+
 change the name of model class into your model's name. 
+
 ```bash
 self.model = CUSTOMIZED_MODEL(self.p.word_vocab_size,
                                     self.word_embedding_dim,
@@ -61,6 +63,7 @@ AlpacaTag:
           - modules
   - annotation
 ```
+
 Acquisition class has active learning methods as functions.
 
 ### How can I create own active learning method?
@@ -92,5 +95,6 @@ def customize_active_learning(self, dataset, model, num_instances, batch_size = 
          i += 1
      self.train_index.update(cur_indices)
 ```
+
 Acquisition class automatically manages indices of already sampled instances and still not sampled instances.
 To use this management, follow the above code and implement your own method (customize_method) on getting scores of the instances.
