@@ -1,4 +1,4 @@
-## Basics
+## Dependencies
 **Setup Python environment**
 
 First we need to install the dependencies. Run the following commands:
@@ -21,9 +21,9 @@ cd ..
 
 ```
 
-## Frontend (Django, Vue.js)
+## Setup the annotation server
 
-We need to compile the frontend. Run the following commands:
+We need to compile the front-end. Run the following commands:
 
 ```bash
 cd annotation/AlpacaTag/server
