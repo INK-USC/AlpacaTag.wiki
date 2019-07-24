@@ -1,4 +1,4 @@
-The AlpacaTag framework is able for customization on the back-end model (Model Customization) and the active learning methods (AL Customization). 
+The AlpacaTag framework is able for customization on the back-end model ([Model Customization](#Model-Customization)) and the active learning methods ([AL Customization](#Active-Learning-Customization)). 
 
 ## Model Customization
 
