@@ -10,7 +10,8 @@ Then, the admin can add accounts for annotators (with only the permission to ann
 ![](https://i.ibb.co/R2PR4Zb/KEi-XO8c86r-M.png)
 ## Set up a new project 
 
-The admin then can go to the project management system (http://ink-ron.usc.edu:22033/projects/)
+The admin then can go to the project management system (http://127.0.0.1:8080/projects/) to create a new project to host the annotation over a corpus. 
+
 
 ## Annotate the sentences
 
