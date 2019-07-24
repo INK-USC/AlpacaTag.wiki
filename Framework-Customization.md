@@ -46,6 +46,7 @@ self.model = CUSTOMIZED_MODEL(self.p.word_vocab_size,
                                     self.p._label_vocab.vocab, pretrained=embeddings)
 ```
 
+
 ## Active learning Customization
 
 ### Where is the active learning methods?
@@ -59,4 +60,35 @@ AlpacaTag:
           - models
           - modules
   - annotation
+```
+Acquisition class has active learning methods as functions.
+
+### How can I create own active learning method?
+
+```bash
+def customize_active_learning(self, dataset, model, num_instances, batch_size = 50):
+    model.train(False)
+
+    probs = np.ones(len(dataset))*float('Inf')     
+    new_dataset = [datapoint for j,datapoint in enumerate(dataset) if j not in self.train_index]
+    new_datapoints = [j for j in range(len(dataset)) if j not in self.train_index] 
+    data_batches = create_batches(new_dataset, batch_size = batch_size, str_words = True, tag_padded = False)
+
+    probscores = []
+    for data in data_batches:
+        scores = customize_method(data)
+        probscores.extend(scores)
+
+     probs[new_datapoints] = np.array(probscores)
+     test_indices = np.argsort(probs)
+     cur_indices = set()
+     i = 0
+     self.return_index = []
+     self.return_score = []
+     while len(cur_indices) < num_instances:
+         cur_indices.add(test_indices[i])
+         self.return_index.append(test_indices[i])
+         self.return_score.append(probs[test_indices[i]])
+         i += 1
+     self.train_index.update(cur_indices)
 ```
