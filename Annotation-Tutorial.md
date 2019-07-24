@@ -50,4 +50,16 @@ There are two sections (Annotation, Recommendation section).
 
 ## Settings
 
+You can optionally enable the embeddings, recommendation options, active learning methods and set the batch size, epoch and acquire size.
+
 [![ezgif.com-video-to-gif-23e0beda769d89d18.gif](https://s3.gifyu.com/images/ezgif.com-video-to-gif-23e0beda769d89d18.gif)](https://gifyu.com/image/EfiG)
+
+* Embedding supports : Glove, Word2Vec, FastText, ELMO, GPT, BERT
+* Recommendation options : Noun Chunk, Model Inference, Dictionary Match
+* Active Learning options : MNLP (Maximum Normalized Log-Probability)
+
+### Recommendation Details
+
+Final recommendations are merged from three options with the priority:
+**Noun Chunk < Model Inference < Dictionary Match**
+![](https://i.ibb.co/vJ5vqRZ/2019-07-23-11-39-42.png)
