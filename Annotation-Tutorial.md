@@ -31,7 +31,7 @@ with open('dataset.txt', 'a') as dataset_file:
         dataset_file.write('\n')
 ```
 
-![](https://i.ibb.co/VMt8rgH/2019-07-23-10-23-47.png)
+![](https://i.ibb.co/vV2zF2j/2019-07-23-10-34-17.png)
 
 ### Define labels
 
