@@ -1,3 +1,5 @@
+The AlpacaTag framework is able for customization on the back-end model (Model Customization) and the active learning methods (AL Customization). 
+
 ## Model Customization
 
 You can build your own model stacking the modules in the project.
@@ -51,7 +53,7 @@ self.model = CUSTOMIZED_MODEL(self.p.word_vocab_size,
 
 ## Active learning Customization
 
-### Where is the active learning methods?
+### Where are the code for Active Learning methods?
 ```bash
 AlpacaTag:
   - alpaca_client
