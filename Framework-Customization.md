@@ -45,4 +45,18 @@ self.model = CUSTOMIZED_MODEL(self.p.word_vocab_size,
                                     self.char_lstm_size,
                                     self.p._label_vocab.vocab, pretrained=embeddings)
 ```
+
 ## Active learning Customization
+
+### Where is the active learning methods?
+```bash
+AlpacaTag:
+  - alpaca_client
+  + alpaca_server:
+      + pytorchAPI
+          + active_learning:
+              - acquisition.py
+          - models
+          - modules
+  - annotation
+```
