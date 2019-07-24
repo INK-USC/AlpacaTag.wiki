@@ -10,4 +10,4 @@ dynamically suggesting annotations and sampling the most informative unlabeled i
 * **Real-time model deployment**: users can deploy their models in downstream systems while new annotations are being made.
 
 
-![](https://raw.githubusercontent.com/INK-USC/AlpacaTag/master/annotation/AlpacaTag/server/static/images/overview.png)
+![](https://raw.githubusercontent.com/INK-USC/AlpacaTag/master/annotation/AlpacaTag/server/static/images/overview.png =250x)
