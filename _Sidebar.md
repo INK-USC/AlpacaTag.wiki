@@ -1,4 +1,4 @@
-* **[Home](https://github.com/INK-USC/AlpacaTag/wiki/)**
+* **[Home](https://github.com/INK-USC/AlpacaTag/wiki/AplacaTag-Wiki)**
 * **[Installation](https://github.com/INK-USC/AlpacaTag/wiki/Installation)**
 * **[Annotation-Tutorial](https://github.com/INK-USC/AlpacaTag/wiki/Annotation-Tutorial)**
 * **[Framework-Customization](https://github.com/INK-USC/AlpacaTag/wiki/Framework-Customization)**
