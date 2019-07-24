@@ -60,6 +60,6 @@ You can optionally enable the embeddings, recommendation options, active learnin
 
 ### Recommendation Details
 
-Final recommendations are merged from three options with the priority:
+Final recommendations are merged from three options with the priority:  
 **Noun Chunk < Model Inference < Dictionary Match**
 ![](https://i.ibb.co/vJ5vqRZ/2019-07-23-11-39-42.png)
