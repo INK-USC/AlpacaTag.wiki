@@ -26,3 +26,6 @@ python setup.py install
 |`.online_learning(sentences, labels, epoch, batch)`|feeds annotated sentences into the model with specified epoch and batch size.|
 |`.active_learning(sentences, acquire)`|Feeds the sentences into the model and get the most ambiguous instances by size of acquire|
 |`.predict(sentences)`|Feeds the sentences and get the prediction|
+
+### tutorial
+
