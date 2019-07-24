@@ -76,7 +76,7 @@ def customize_active_learning(self, dataset, model, num_instances, batch_size = 
 
     probscores = []
     for data in data_batches:
-        scores = customize_method(data)
+        scores = customize_method(data) # you need to change here
         probscores.extend(scores)
 
      probs[new_datapoints] = np.array(probscores)
@@ -92,3 +92,5 @@ def customize_active_learning(self, dataset, model, num_instances, batch_size = 
          i += 1
      self.train_index.update(cur_indices)
 ```
+Acquisition class automatically manages indices of already sampled instances and still not sampled instances.
+To use this management, follow the above code and implement your own method (customize_method) on getting scores of the instances.
