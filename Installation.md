@@ -46,21 +46,11 @@ Next we need to create a user who can login to the admin site. Run the following
 python manage.py createsuperuser
 ```
 
-Enter your desired username and press enter.
+Enter the admin username and email address and the password and press enter.
 
 ```bash
 Username: admin
-```
-
-You will then be prompted for your desired email address:
-
-```bash
 Email address: admin@example.com
-```
-
-The final step is to enter your password. You will be asked to enter your password twice, the second time as a confirmation of the first.
-
-```bash
 Password: **********
 Password (again): *********
 Superuser created successfully.
