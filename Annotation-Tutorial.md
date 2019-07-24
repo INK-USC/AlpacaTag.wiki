@@ -41,3 +41,7 @@ Online learning needs mappings of words and labels to feature indices at the ini
 ![](https://i.ibb.co/8bDBrMV/2019-07-23-10-56-55.png)
 
 ## Annotate the sentences with the intelligent recommendations
+
+There are two sections (Annotation, Recommendation section).
+
+![](https://i.ibb.co/2ZkNNDm/ezgif-com-video-to-gif.gif)
