@@ -12,7 +12,7 @@ dynamically suggesting annotations and sampling the most informative unlabeled i
 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/INK-USC/AlpacaTag/master/annotation/AlpacaTag/server/static/images/overview.png" width=400px> 
+<img src="https://raw.githubusercontent.com/INK-USC/AlpacaTag/master/annotation/AlpacaTag/server/static/images/overview.png" width=450px> 
 </p>
 
 ### Documentation Outline
