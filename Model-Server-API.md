@@ -21,10 +21,8 @@ python setup.py install
 ### methods
 | Method |  Description |
 |--------|------|
-|`.encode()`|Encode a list of strings to a list of vectors|
-|`.encode_async()`|Asynchronous encode batches from a generator|
-|`.fetch()`|Fetch all encoded vectors from server and return them in a generator, use it with `.encode_async()` or `.encode(blocking=False)`. Sending order is NOT preserved.|
-|`.fetch_all()`|Fetch all encoded vectors from server and return them in a list, use it with `.encode_async()` or `.encode(blocking=False)`. Sending order is preserved.|
-|`.close()`|Gracefully close the connection between the client and the server|
-|`.status`|Get the client status in JSON format|
-|`.server_status`|Get the server status in JSON format|
+|`.initiate(project_id)`|Model Initiate: If the model of same project id already exists in the directory, this method loads the model. If not, initiates the model|
+|`.online_initiate(sentences, predefined_label)`|If the model is firstly initialized, it needs to make mappings of words, chars and labels to feature indices. (word_vocab, char_vocab, label_vocab)|
+|`.online_learning(sentences, labels, epoch, batch)`|feeds annotated sentences into the model with specified epoch and batch size.|
+|`.active_learning(sentences, acquire)`|Feeds the sentences into the model and get the most ambiguous instances by size of acquire|
+|`.predict(sentences)`|Feeds the sentences and get the prediction|
