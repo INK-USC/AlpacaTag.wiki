@@ -70,24 +70,16 @@ Password (again): *********
 Superuser created successfully.
 ```
 
-**Running Django development server**
+## Start servers
 
-```bash
-python manage.py runserver
-```
-Now, open a Web browser and go to <http://127.0.0.1:8000>.
-If you run on your own server, use this command.
-
-```bash
-python manage.py runserver 0.0.0.0:8000
-```
-
-## Backend (Pytorch, ZeroMQ)
-
-**Server-side**
+**Start the Model Server**
 
 ```bash
 cd ../../
 cd alpaca_server/alpaca_serving/server
 python main.py
+```
+**Start Django Server**
+```bash
+python manage.py runserver 0.0.0.0:8000
 ```
