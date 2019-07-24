@@ -23,7 +23,7 @@ AlpacaTag:
 
 Using the modules we have, build your own model by simple stacking the modules. Then, put your model into models folder.
 
-### How can I change the model to my customized model?
+### How should I customize the back-end models?
 
 wrapper.py
 ```python
