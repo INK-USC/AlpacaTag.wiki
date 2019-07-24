@@ -26,7 +26,7 @@ Using the modules we have, build your own model by simple stacking the modules. 
 ### How can I change the model to my customized model?
 
 wrapper.py
-```bash
+```python
 self.model = CNN_BiLSTM_CRF(self.p.word_vocab_size,
                                     self.word_embedding_dim,
                                     self.word_lstm_size,
@@ -38,7 +38,7 @@ self.model = CNN_BiLSTM_CRF(self.p.word_vocab_size,
 
 change the name of model class into your model's name. 
 
-```bash
+```python
 self.model = CUSTOMIZED_MODEL(self.p.word_vocab_size,
                                     self.word_embedding_dim,
                                     self.word_lstm_size,
@@ -68,7 +68,7 @@ Acquisition class has active learning methods as functions.
 
 ### How can I create own active learning method?
 
-```bash
+```python
 def customize_active_learning(self, dataset, model, num_instances, batch_size = 50):
     model.train(False)
 
