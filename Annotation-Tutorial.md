@@ -14,8 +14,7 @@ The admin then can go to the project management system (http://127.0.0.1:8080/pr
 
 Setting up a project needs:
 
-![](https://ibb.co/0trk0Xb)
+![](https://ibb.co/0trk0Xb/2019-07-23-10-18-45.png)
 
-* 
 
 ## Annotate the sentences with the intelligent recommendations
