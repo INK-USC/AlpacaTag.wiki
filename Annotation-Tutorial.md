@@ -10,11 +10,27 @@ Then, the admin can add accounts for annotators (with only the permission to ann
 ![](https://i.ibb.co/R2PR4Zb/KEi-XO8c86r-M.png)
 ## Set up a new project 
 
+### Create Project
+
 The admin then can go to the project management system (http://127.0.0.1:8080/projects/) to create a new project to host the annotation over a corpus. 
 
-Setting up a project needs:
+![](https://i.ibb.co/pydgHPF/2019-07-23-10-18-45.png)
 
-![](https://ibb.co/0trk0Xb/2019-07-23-10-18-45.png)
+### Upload Datasets
 
+The admin needs to convert the dataset into CSV or JSON format. Then upload it to the server.
+
+```python
+import json
+with open('dataset.txt', 'a') as dataset_file:
+    for I, sent in enumerate(sentences):
+        data = {}
+        data['text'] = sent
+        data['external_id'] = I
+        json.dump(data, dataset_file)
+        dataset_file.write('\n')
+```
+
+![](https://i.ibb.co/VMt8rgH/2019-07-23-10-23-47.png)
 
 ## Annotate the sentences with the intelligent recommendations
