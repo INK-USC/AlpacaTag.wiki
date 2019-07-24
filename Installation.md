@@ -1,3 +1,4 @@
+## Basics
 **Setup Python environment**
 
 First we need to install the dependencies. Run the following commands:
