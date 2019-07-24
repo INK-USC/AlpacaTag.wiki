@@ -1,1 +1,1 @@
-by INK Research Lab at USC
+by [INK Research Lab at USC](http://inklab.usc.edu)
