@@ -33,4 +33,11 @@ with open('dataset.txt', 'a') as dataset_file:
 
 ![](https://i.ibb.co/VMt8rgH/2019-07-23-10-23-47.png)
 
+### Define labels
+
+When you first create the project, you need to pre-define the labels first for the online learning.
+Online learning needs mappings of words and labels to feature indices at the initial stage
+
+![](https://i.ibb.co/SJN45B8/2019-07-23-10-30-52.png)
+
 ## Annotate the sentences with the intelligent recommendations
