@@ -47,3 +47,7 @@ There are two sections (Annotation, Recommendation section).
 2. To use the recommendation in the lower section, click the suggested span which is underlined. suggested type is bounded with red line. to confirm the annotation, click a suggested type or press a shortcut key.
 
 [![ezgif.com-video-to-gifbe0e8ff3d9c9cee4.gif](https://s3.gifyu.com/images/ezgif.com-video-to-gifbe0e8ff3d9c9cee4.gif)](https://gifyu.com/image/EfiU)
+
+## Settings
+
+[![ezgif.com-video-to-gif-23e0beda769d89d18.gif](https://s3.gifyu.com/images/ezgif.com-video-to-gif-23e0beda769d89d18.gif)](https://gifyu.com/image/EfiG)
