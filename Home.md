@@ -9,5 +9,4 @@ dynamically suggesting annotations and sampling the most informative unlabeled i
 * **Automatic crowd consolidation**: enhancing real-time inter-annotator agreement by merging inconsistent labels from multiple annotators.
 * **Real-time model deployment**: users can deploy their models in downstream systems while new annotations are being made.
 
-
-![](https://raw.githubusercontent.com/INK-USC/AlpacaTag/master/annotation/AlpacaTag/server/static/images/overview.png =250x)
+<img src="https://raw.githubusercontent.com/INK-USC/AlpacaTag/master/annotation/AlpacaTag/server/static/images/overview.png" alt="drawing" width="200"/>
