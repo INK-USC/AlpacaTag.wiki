@@ -1,7 +1,7 @@
-* Home
-* Installation
-* Annotation Tutorial
-* Customize AlapcaTag
-* Model Server APIs
+* **Home**
+* **Installation**
+* **Annotation Tutorial**
+* **Customize AlapcaTag**
+* **Model Server APIs**
 
 
