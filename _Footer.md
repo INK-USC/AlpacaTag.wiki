@@ -1,1 +1,1 @@
-This is a footer
+by INK Research Lab at USC
