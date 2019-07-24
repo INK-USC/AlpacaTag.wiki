@@ -70,3 +70,7 @@ ac.predict(‘New York and Paris’)
 
 It's because of resource overloaded in the server-side.
 Wait 2~3 seconds and Try request again.
+
+## Using AlpacaServer
+
+### Installation
