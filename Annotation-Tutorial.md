@@ -31,13 +31,13 @@ with open('dataset.txt', 'a') as dataset_file:
         dataset_file.write('\n')
 ```
 
-![](https://i.ibb.co/vV2zF2j/2019-07-23-10-34-17.png)
+![](https://i.ibb.co/zFd68hs/2019-07-23-10-56-43.png)
 
 ### Define labels
 
 When you first create the project, you need to pre-define the labels first for the online learning.
 Online learning needs mappings of words and labels to feature indices at the initial stage
 
-![](https://i.ibb.co/SJN45B8/2019-07-23-10-30-52.png)
+![](https://i.ibb.co/8bDBrMV/2019-07-23-10-56-55.png)
 
 ## Annotate the sentences with the intelligent recommendations
