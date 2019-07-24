@@ -14,11 +14,11 @@ AlpacaTag:
 The best way to install the client is via setup.py install.
 move into alpaca_client directory and enter the command:
 
-```python
+```bash
 python setup.py install
 ```
 
-### methods
+### Methods
 | Method |  Description |
 |--------|------|
 |`.initiate(project_id)`|Model Initiate: If the model of same project id already exists in the directory, this method loads the model. If not, initiates the model|
@@ -27,15 +27,15 @@ python setup.py install
 |`.active_learning(sentences, acquire)`|Feeds the sentences into the model and get the most ambiguous instances by size of acquire|
 |`.predict(sentences)`|Feeds the sentences and get the prediction|
 
-### tutorial
+### Tutorial
 
-#### 1. connect to server
+#### 1. Connect to server
 ```python
 from alpaca_serving.client import *
 ac = AlpacaClient()
 ```
 
-#### 2. initiate the model
+#### 2. Initiate the model
 ```python
 ac.initiate(1)
 # 'MODEL INITIATED' if there is no existing model with same project_id = 1
