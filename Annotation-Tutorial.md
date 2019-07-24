@@ -15,6 +15,4 @@ The admin then can go to the project management system (http://127.0.0.1:8080/pr
 Setting up a project needs:
 * 
 
-## Annotate the sentences
-
-## Applying the recommendations
+## Annotate the sentences with the intelligent recommendations
