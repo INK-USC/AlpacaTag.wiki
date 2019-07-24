@@ -68,4 +68,5 @@ ac.predict(‘New York and Paris’)
 
 ### What if 'error' message comes out?
 
-It's because of 
+It's because of resource overloaded in the server-side.
+Wait 2~3 seconds and Try request again.
