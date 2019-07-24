@@ -66,3 +66,6 @@ ac.predict(‘New York and Paris’)
 # {'words': ['Paris', 'and', 'New', 'York'], 'entities': [], 'tags': [['B-LOC', 'O', 'B-LOC', 'I-LOC']]}
 ```
 
+### What if 'error' message comes out?
+
+It's because of 
