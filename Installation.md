@@ -19,10 +19,6 @@ cd alpaca_client
 python setup.py install
 cd ..
 
-# server packaging is not implemented yet.
-cd alpaca_server
-python setup.py install
-cd ..
 ```
 
 ## Frontend (Django, Vue.js)
