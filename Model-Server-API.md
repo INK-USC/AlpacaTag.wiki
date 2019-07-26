@@ -14,18 +14,26 @@ AlpacaTag:
 The best way to install the client is via setup.py install.
 move into alpaca_server directory and enter the command:
 
-```bash
+```python
 python -m pip install --no-deps --ignore-installed .
 ```
 
 Actually, we can just enter this command:
 
-```bash
+```python
 python setup.py install
 ```
 
 However, we are assuming that you are in the Conda environment.
 To apply the entry_points in Conda environment, you should enter the first command
+
+### start AlpacaServer
+
+```python
+alpaca-serving-start
+```
+
+
 ## Using AlpacaClient
 
 ### Installation
