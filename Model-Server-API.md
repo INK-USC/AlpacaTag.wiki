@@ -30,9 +30,9 @@ To apply the entry_points in Conda environment, you should enter the first comma
 ### start AlpacaServer
 
 ```bash
-alpaca-serving-start
+CUDA_VISIBLE_DEVICES=" " alpaca-serving-start
 ```
-
+Currently, GPU does not support.
 
 ## Using AlpacaClient
 
