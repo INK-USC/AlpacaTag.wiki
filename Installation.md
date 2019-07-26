@@ -47,9 +47,7 @@ Password (again): *********
 Superuser created successfully.
 ```
 
-## Start servers
-
-**Start Django Server**
+**Start Annotation Server**
 ```bash
 python manage.py runserver 0.0.0.0:8000
 ```
