@@ -14,13 +14,13 @@ AlpacaTag:
 The best way to install the client is via setup.py install.
 move into alpaca_server directory and enter the command:
 
-```python
+```bash
 python -m pip install --no-deps --ignore-installed .
 ```
 
 Actually, we can just enter this command:
 
-```python
+```bash
 python setup.py install
 ```
 
@@ -29,7 +29,7 @@ To apply the entry_points in Conda environment, you should enter the first comma
 
 ### start AlpacaServer
 
-```python
+```bash
 alpaca-serving-start
 ```
 
