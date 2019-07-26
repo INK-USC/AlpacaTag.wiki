@@ -1,3 +1,31 @@
+
+## Using AlpacaServer
+
+### Installation
+
+```bash
+AlpacaTag:
+  - alpaca_client
+  + alpaca_server:
+     - alpaca_model
+     - alpaca_serving
+  - annotation
+```
+The best way to install the client is via setup.py install.
+move into alpaca_server directory and enter the command:
+
+```bash
+python -m pip install --no-deps --ignore-installed .
+```
+
+Actually, we can just enter this command:
+
+```bash
+python setup.py install
+```
+
+However, we are assuming that you are in the Conda environment.
+To apply the entry_points in Conda environment, you should enter the first command
 ## Using AlpacaClient
 
 ### Installation
@@ -70,7 +98,3 @@ ac.predict(‘New York and Paris’)
 
 It's because of resource overloaded in the server-side.
 Wait 2~3 seconds and Try request again.
-
-## Using AlpacaServer
-
-### Installation
