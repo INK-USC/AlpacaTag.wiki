@@ -15,7 +15,7 @@ The best way to install the client is via setup.py install.
 move into alpaca_server directory and enter the command:
 
 ```bash
-python -m pip install --no-deps --ignore-installed .
+python -m pip install .
 ```
 
 Actually, we can just enter this command:
