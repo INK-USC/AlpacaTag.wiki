@@ -12,15 +12,6 @@ pip install -r requirements.txt
 python -m spacy download en
 ```
 
-Install the server and client.
-
-```bash
-cd alpaca_client
-python setup.py install
-cd ..
-
-```
-
 ## Setup the annotation server
 
 We need to compile the front-end. Run the following commands:
@@ -58,13 +49,6 @@ Superuser created successfully.
 
 ## Start servers
 
-**Start the Model Server**
-
-```bash
-cd ../../
-cd alpaca_server/alpaca_serving/server
-python main.py
-```
 **Start Django Server**
 ```bash
 python manage.py runserver 0.0.0.0:8000
