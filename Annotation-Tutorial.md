@@ -46,7 +46,7 @@ There are two sections (Annotation, Recommendation section).
 1. You can directly annotate in the upper section by simply selecting the spans
 2. To use the recommendation in the lower section, click the suggested span which is underlined. suggested type is bounded with red line. to confirm the annotation, click a suggested type or press a shortcut key.
 
-![](figures/recommendation-fast.gif)
+![](https://github.com/INK-USC/AlpacaTag/raw/master/figures/recommendation-fast.gif)
 
 ## Settings
 
