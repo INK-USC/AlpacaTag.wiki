@@ -1,5 +1,5 @@
 ## Create annotator accounts
-After the [Installation](https://github.com/INK-USC/AlpacaTag/wiki/Installation), we can start both the annotation server and the model server. Make sure you can open the link of the annotation server, say it is `127.0.0.1:8080`.
+After the [Installation](https://github.com/INK-USC/AlpacaTag/wiki/Installation), we can start both the annotation server and the model server. Make sure you can open the link of the annotation server, say it is `127.0.0.1:8080` and you can visit "http://0.0.0.0:8080/login". Note that the link "http://0.0.0.0:8080/" will redirect to our homepage.
 
 First, the administrator should log in the user management system (http://127.0.0.1:8080/admin/) with the admin account name and password (you created this before when you installed the framework). 
 
