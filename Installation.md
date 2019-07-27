@@ -83,3 +83,4 @@ Superuser created successfully.
 ```bash
 python manage.py runserver 0.0.0.0:8000
 ```
+Please follow the [annotation documentation](https://github.com/INK-USC/AlpacaTag/wiki/Annotation-Tutorial) to continue the tutorial.
