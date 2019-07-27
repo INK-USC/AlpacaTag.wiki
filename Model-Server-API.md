@@ -1,7 +1,7 @@
 
 ## Using AlpacaServer
 
-### Installation
+### Installation (You can skip this part if you already installed it.)
 
 ```bash
 AlpacaTag:
@@ -11,7 +11,6 @@ AlpacaTag:
      - alpaca_serving
   - annotation
 ```
-The best way to install the client is via setup.py install.
 move into alpaca_server directory and enter the command:
 
 ```bash
@@ -27,7 +26,7 @@ Currently, GPU does not support.
 
 ## Using AlpacaClient
 
-### Installation
+### Installation (You can skip this part if you already installed it.)
 
 ```bash
 AlpacaTag:
@@ -37,8 +36,6 @@ AlpacaTag:
   - alpaca_server
   - annotation
 ```
-
-The best way to install the client is via setup.py install.
 move into alpaca_client directory and enter the command:
 
 ```bash
