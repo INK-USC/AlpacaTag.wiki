@@ -18,15 +18,6 @@ move into alpaca_server directory and enter the command:
 python -m pip install .
 ```
 
-Actually, we can just enter this command:
-
-```bash
-python setup.py install
-```
-
-However, we are assuming that you are in the Conda environment.
-To apply the entry_points in Conda environment, you should enter the first command
-
 ### start AlpacaServer
 
 ```bash
@@ -51,7 +42,7 @@ The best way to install the client is via setup.py install.
 move into alpaca_client directory and enter the command:
 
 ```bash
-python setup.py install
+python -m pip install .
 ```
 
 ### Methods
