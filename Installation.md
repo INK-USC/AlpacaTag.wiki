@@ -11,7 +11,39 @@ conda activate alpaca
 pip install -r requirements.txt
 python -m spacy download en
 ```
+## Setup the model server
 
+### Alpaca Server Installation
+
+```bash
+AlpacaTag:
+  - alpaca_client
+  + alpaca_server:
+     - alpaca_model
+     - alpaca_serving
+  - annotation
+```
+move into alpaca_server directory and enter the command:
+
+```bash
+python -m pip install .
+```
+
+### Alpaca Client Installation
+
+```bash
+AlpacaTag:
+  + alpaca_client:
+      - __init__.py
+      - setup.py
+  - alpaca_server
+  - annotation
+```
+move into alpaca_client directory and enter the command:
+
+```bash
+python -m pip install .
+```
 ## Setup the annotation server
 
 We need to compile the front-end. Run the following commands:
