@@ -46,7 +46,7 @@ There are two sections (Annotation, Recommendation section).
 1. You can directly annotate in the upper section by simply selecting the spans
 2. To use the recommendation in the lower section, click the suggested span which is underlined. suggested type is bounded with red line. to confirm the annotation, click a suggested type or press a shortcut key.
 
-[![recommendation-fast.gif](https://s3.gifyu.com/images/recommendation-fast.gif)](https://gifyu.com/image/E5o5)
+[![recommendation-fast.md.gif](https://s3.gifyu.com/images/recommendation-fast.md.gif)](https://gifyu.com/image/E5o5)
 ## Settings
 
 You can optionally enable the embeddings, recommendation options, active learning methods and set the batch size, epoch and acquire size.
